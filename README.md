@@ -82,6 +82,22 @@ Mathpix has been the go-to tool for converting equations for over a decade. Its 
 
 ---
 
+### PDF Smart Kit
+
+**[pdfsmartkit.org/pdf-to-markdown](https://pdfsmartkit.org/pdf-to-markdown)** — Free browser-based PDF-to-Markdown converter; the file is processed locally and never uploaded.
+
+**Key Features:**
+- Rebuilds headings, bullet lists, tables, and paragraphs from the text layer and page layout
+- Automatic OCR fallback for scanned pages with no text layer
+- No account, page limit, or watermark; everything runs in the browser
+
+**Pricing:** Free.
+
+**Best for:** Anyone who wants a quick, private PDF-to-Markdown conversion without uploading the document.
+
+**Limitations:** Structure recovery is heuristic — complex multi-column layouts, math/LaTeX, and heavily designed pages need manual cleanup, and OCR accuracy on poor scans is limited.
+
+---
 ## 📦 Open-Source Libraries
 
 ### Marker
